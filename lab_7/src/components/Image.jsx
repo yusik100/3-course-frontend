@@ -39,7 +39,7 @@ function Image() {
           {isVisible && (
             <img
               id="lviv-photo"
-              src="/lviv.jpg"
+              src="./lviv.jpg"
               alt="Фото міста Львів"
               width={width}
             />
