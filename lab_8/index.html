@@ -1,24 +1,139 @@
 <!doctype html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Восьма лабораторна робота — верстка сайту за зразком" />
-  <meta name="keywords" content="html, css, верстка, лабораторна" />
-  <title>Костанді Ю. А., ІМ-41, Лабораторна робота №8, Варіант - 29</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@600;700&display=swap"
-    rel="stylesheet"
-  />
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-  />
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Восьма лабораторна робота — верстка сайту за зразком" />
+    <meta name="keywords" content="html, css, верстка, лабораторна" />
+    <title>Костанді Ю. А., ІМ-41, Лабораторна робота №8, Варіант - 29</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
-  <script src="script.js"></script>
+    <header class="hero" id="top">
+        <div class="container">
+            <div class="navbar">
+                <a href="#top" class="logo">illdy</a>
+
+                <button class="burger" id="burger-btn" aria-label="Toggle menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <nav class="nav" id="main-nav">
+                    <ul class="nav-list">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Portfolio</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#team">Our Team</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="hero-content">
+                <h1>Clean<span class="dot">.</span>Slick<span class="dot">.</span>Pixel Perfect</h1>
+                <p class="hero-subtitle">
+                    Ut vitae felis elementum lectus consectetur tincidunt. Donec iaculis, nisi ac suscipit accumsan,
+                    ligula tortor eleifend felis, sit amet scelerisque sem massa eget eros.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#about" class="btn btn-outline">Learn more</a>
+                    <a href="#contact" class="btn btn-primary">Download</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2>About</h2>
+                    <p>
+                        Mauris viverra a velit vel mattis. Donec malesuada faucibus scelerisque. Ut egestas aliquam odio
+                        quis posuere. Vestibulum non nisl vitae eros suscipit porta non ut purus. Nullam nec sem ornare,
+                        aliquam nunc ut, porttitor tortor. Cras arcu lacus, fermentum convallis ullamcorper non, mattis
+                        quis lorem. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec iaculis auctor
+                        nulla quis rutrum.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-item skill-coral">
+                        <div class="skill-bar">
+                            <div class="skill-fill" style="width: 60%;">
+                                <span class="skill-badge">60%</span>
+                                <span class="skill-dot"></span>
+                            </div>
+                        </div>
+                        <div class="skill-label">
+                            <i class="fa-solid fa-font"></i>
+                            <span>Typography</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-item skill-yellow">
+                        <div class="skill-bar">
+                            <div class="skill-fill" style="width: 82%;">
+                                <span class="skill-badge">82%</span>
+                                <span class="skill-dot"></span>
+                            </div>
+                        </div>
+                        <div class="skill-label">
+                            <i class="fa-solid fa-pencil"></i>
+                            <span>Design</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-item skill-purple">
+                        <div class="skill-bar">
+                            <div class="skill-fill" style="width: 86%;">
+                                <span class="skill-badge">86%</span>
+                                <span class="skill-dot"></span>
+                            </div>
+                        </div>
+                        <div class="skill-label">
+                            <i class="fa-solid fa-code"></i>
+                            <span>Development</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Projects</h2>
+                    <p>Duis et elementum lacus, sed faucibus arcu</p>
+                </div>
+            </div>
+
+            <div class="projects-grid">
+                <a href="#projects" class="project-card">
+                    <img src="img/project-1.jpg" alt="Project 1" />
+                </a>
+                <a href="#projects" class="project-card">
+                    <img src="img/project-2.jpg" alt="Project 2" />
+                </a>
+                <a href="#projects" class="project-card">
+                    <img src="img/project-3.jpg" alt="Project 3" />
+                </a>
+                <a href="#projects" class="project-card">
+                    <img src="img/project-4.jpg" alt="Project 4" />
+                </a>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
 </body>
+
 </html>
